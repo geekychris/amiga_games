@@ -1,0 +1,27 @@
+# Walkthrough script for Jump Quest (see docs/WALKTHROUGHS.md in amiga_mcp for the format).
+# Scripted from the documented controls; replay it with `python -m amiga_devbench walkthrough jump_quest`.
+version 1
+game jump_quest
+wait 150
+caption "Title screen"
+screenshot title
+key return
+wait 100
+caption "The game starts"
+screenshot start
+wait 20
+caption "Run right"
+key right hold 40
+wait 40
+screenshot play1
+wait 20
+caption "Jump the first gap"
+key space
+wait 30
+key right hold 20
+key space
+wait 40
+screenshot play2
+wait 60
+caption "End of the script"
+end

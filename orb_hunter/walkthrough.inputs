@@ -1,0 +1,28 @@
+# Walkthrough script for Orb Hunter (see docs/WALKTHROUGHS.md in amiga_mcp for the format).
+# Scripted from the documented controls; replay it with `python -m amiga_devbench walkthrough orb_hunter`.
+version 1
+game orb_hunter
+wait 150
+caption "Title screen"
+screenshot title
+key return
+wait 100
+caption "The game starts"
+screenshot start
+wait 20
+caption "Walk right into the first room"
+key right hold 40
+wait 40
+screenshot play1
+wait 20
+caption "Jump and shoot"
+key up
+wait 20
+key space
+wait 10
+key space
+wait 40
+screenshot play2
+wait 60
+caption "End of the script"
+end

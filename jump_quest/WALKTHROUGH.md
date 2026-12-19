@@ -1,0 +1,39 @@
+# Jump Quest: walkthrough
+
+Replay it: `python -m amiga_devbench walkthrough jump_quest` (needs a DevBench with WinUAE; the button *Watch walkthrough* on the DevBench header does the same). The script is `walkthrough.inputs`.
+
+> **Status:** the script follows the controls documented below and has not yet been recorded against a live WinUAE: run it once with `--record` to replace the screenshots with `screenshots/wt_*.png` and add `expect` lines for what you see.
+
+## Goal
+
+Platformer with RJ and Dale, one or two players taking turns.
+
+## Controls
+
+| |
+|---|
+| Cursor keys, WASD or joystick: move |
+| Space, left Alt, Z, C or fire: jump |
+| Title: left/right pick RJ or Dale, up/down 1 or 2 players |
+| Return, Space or fire: start; Esc: quit |
+
+## How it plays
+
+Platformer with RJ and Dale, one or two players taking turns.
+
+![Jump Quest](docs/screen.png)
+
+## Tips
+
+- The script starts the game with the `return` key; the controls table lists how to quit.
+- The replay does not press Esc, so the game is left running for you to continue from the end of the script.
+
+## Walkthrough
+
+The script plays these steps in order (the same captions the DevBench shows):
+
+1. Title screen
+2. The game starts
+3. Run right
+4. Jump the first gap
+5. End of the script

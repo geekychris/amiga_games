@@ -1,0 +1,4 @@
+# <id> <reason>: games.ini entries without a walkthrough
+boing_ball a demo, not a game: nothing to play through
+starfield a demo, not a game: nothing to play through
+plasma a demo, not a game: nothing to play through
