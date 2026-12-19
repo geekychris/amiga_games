@@ -38,3 +38,5 @@ The script plays these steps in order (the same captions the DevBench shows):
 3. Run right and collect gold
 4. Climb a ladder
 5. End of the script
+
+> **Status:** this script was written from the documented controls and has not yet been recorded on a live WinUAE. It has no `expect` assertions and uses the committed `docs/screen.png` as its screenshot, so a replay only proves it plays to the end.
