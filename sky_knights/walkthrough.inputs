@@ -1,0 +1,28 @@
+# Walkthrough script for Sky Knights (see docs/WALKTHROUGHS.md in amiga_mcp for the format).
+# Scripted from the documented controls; replay it with `python -m amiga_devbench walkthrough sky_knights`.
+version 1
+game sky_knights
+wait 150
+caption "Title screen"
+screenshot title
+key f1
+wait 100
+caption "The game starts"
+screenshot start
+wait 20
+caption "Flap to gain height"
+key space
+wait 12
+key space
+wait 12
+key space
+wait 40
+screenshot play1
+wait 20
+caption "Fly right"
+key d hold 30
+wait 40
+screenshot play2
+wait 60
+caption "End of the script"
+end

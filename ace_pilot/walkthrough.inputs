@@ -1,0 +1,28 @@
+# Walkthrough script for Ace Pilot (see docs/WALKTHROUGHS.md in amiga_mcp for the format).
+# Scripted from the documented controls; replay it with `python -m amiga_devbench walkthrough ace_pilot`.
+version 1
+game ace_pilot
+wait 150
+caption "Title screen"
+screenshot title
+key f1
+wait 100
+caption "The game starts"
+screenshot start
+wait 20
+caption "Start a one-player dogfight"
+key space
+wait 60
+wait 40
+screenshot play1
+wait 20
+caption "Climb and open fire"
+key up hold 20
+key space
+wait 10
+key space
+wait 40
+screenshot play2
+wait 60
+caption "End of the script"
+end

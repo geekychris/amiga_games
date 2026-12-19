@@ -1,0 +1,28 @@
+# Walkthrough script for Lunar Rider (see docs/WALKTHROUGHS.md in amiga_mcp for the format).
+# Scripted from the documented controls; replay it with `python -m amiga_devbench walkthrough lunar_rider`.
+version 1
+game lunar_rider
+wait 150
+caption "Title screen"
+screenshot title
+key up
+wait 100
+caption "The game starts"
+screenshot start
+wait 20
+caption "Speed up along the moon"
+key right hold 30
+wait 40
+screenshot play1
+wait 20
+caption "Jump a crater and shoot a rock"
+key up
+wait 40
+key a
+wait 20
+key a
+wait 40
+screenshot play2
+wait 60
+caption "End of the script"
+end

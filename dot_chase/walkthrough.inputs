@@ -1,0 +1,25 @@
+# Walkthrough script for Dot Chase (see docs/WALKTHROUGHS.md in amiga_mcp for the format).
+# Scripted from the documented controls; replay it with `python -m amiga_devbench walkthrough dot_chase`.
+version 1
+game dot_chase
+wait 150
+caption "Title screen"
+screenshot title
+key space
+wait 100
+caption "The game starts"
+screenshot start
+wait 20
+caption "Run right through the hedge maze"
+key right hold 30
+wait 40
+screenshot play1
+wait 20
+caption "Turn down and left, away from the spiders"
+key down hold 20
+key left hold 20
+wait 40
+screenshot play2
+wait 60
+caption "End of the script"
+end
